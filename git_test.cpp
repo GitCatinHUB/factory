@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello Git_brach1!" << endl;
+    cout << "Hello Git_NewBranch1!" << endl;
     return 0;
 }
