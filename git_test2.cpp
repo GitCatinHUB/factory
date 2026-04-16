@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello Git_leanBranch2!" << endl;
+    cout << "Hello leanBranch2`!" << endl;
     return 0;
 }
